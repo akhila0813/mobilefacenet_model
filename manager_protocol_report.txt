@@ -1,0 +1,12 @@
+MobileFaceNet - Manager Protocol Report
+=======================================
+Dataset: 100 Identities x 10 Images (1000 Total)
+Protocol: Leave-One-Out (1 vs 999)
+Rank-1 Accuracy: 96.00%
+Average Top-1/Top-2 Gap: 0.3482
+Confusion Matrix (Thresh=0.5):
+[[ 40   0]
+ [200 760]]
+
+[TN FP]
+[FN TP]
